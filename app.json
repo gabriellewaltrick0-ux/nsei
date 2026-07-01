@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Celula Vida",
+    "slug": "celulavida",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/galinha.jpg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/galinha.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/galinha.jpg",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/galinha.jpg"
+    },
+    "plugins": []
+  }
+}
